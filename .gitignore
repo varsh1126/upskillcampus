@@ -1,0 +1,13 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Ignore trained model files
+smart_city_traffic/outputs/models/*.pkl
